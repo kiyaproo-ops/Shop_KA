@@ -1,7 +1,5 @@
-// Public client configuration. Replace these values with your Backendless app values.
-// Use the JavaScript API Key only. Never put a secret/server-side key here.
 window.STORE_CONFIG = {
-  appId: "",
-  apiKey: "",
-  region: "EU"
+  "appId": "6B5BF8D0-F15B-4E29-924B-4A59530B76F1",
+  "apiKey": "95C25085-375D-4929-9416-595A7019CDD9",
+  "region": "EU"
 };
