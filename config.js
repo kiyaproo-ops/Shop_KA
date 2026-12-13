@@ -1,5 +1,5 @@
 window.STORE_CONFIG = {
   "appId": "241A87D6-C612-4E41-92A8-F9713B1D1AA3",
   "apiKey": "95C25085-375D-4929-9416-595A7019CDD9",
-  "region": "EU"
+  "region": "US"
 };
